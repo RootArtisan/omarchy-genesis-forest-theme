@@ -12,6 +12,8 @@ A 40-second loop without a visible seam, set at the beginning of summer:
 - A doe touches her fawn, an owl on a bough blinks and turns its head, four pigeons cross the mist and two butterflies pass by.
 - Mist, rays of light, vines, ferns, young oaks and a few falling leaves all follow the same wind.
 
+[![Watch the film, with sound](tour/film.jpg)](https://youtu.be/MAMe514DjDc)
+
 ![The whole landscape](tour/1-landscape.jpg)
 
 | | |
