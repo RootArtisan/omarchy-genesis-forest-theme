@@ -2,7 +2,7 @@
 
 A dark, quiet, grey-green Omarchy theme: one massive tree in an ancient forest, and new life rising from its roots.
 
-![Preview](preview.png)
+![The whole landscape](tour/1-landscape.jpg)
 
 ## The moving background
 
@@ -13,8 +13,6 @@ A 40-second loop without a visible seam, set at the beginning of summer:
 - Mist, rays of light, vines, ferns, young oaks and a few falling leaves all follow the same wind.
 
 [![Watch the film, with sound](tour/film.jpg)](https://youtu.be/MAMe514DjDc)
-
-![The whole landscape](tour/1-landscape.jpg)
 
 | | |
 |---|---|
@@ -35,7 +33,9 @@ Before you install:
 
 ## Terminal transparency
 
-The preview shows terminals partly see-through. A theme cannot set this by itself. We use our own free slider for the bar, [Window transparency](https://github.com/RootArtisan/omarchy-window-transparency); the theme works without it.
+The picture below shows terminals partly see-through. A theme cannot set this by itself. We use our own free slider for the bar, [Window transparency](https://github.com/RootArtisan/omarchy-window-transparency); the theme works without it.
+
+![The theme in use](preview.png)
 
 ## If something goes wrong
 
