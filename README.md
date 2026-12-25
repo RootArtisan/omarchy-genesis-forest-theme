@@ -28,7 +28,7 @@ Before you install:
 
 - Tested on Omarchy 4.6.1, on one laptop with a 1920×1200 screen. It holds only colors, one picture and one film, no programs.
 - The download is about 36 MB, mostly the film.
-- The background is a still picture (2560×1600) with a moving loop (1920×1200, 30 frames per second). Omarchy plays the loop while you are on AC power and shows the still on battery. A moving background uses more power than a still one.
+- The background is a still picture (2560×1600) with a moving loop (1920×1200, 30 frames per second). Omarchy plays the loop while you are on AC power and shows the still on battery. The motion costs more power than a still picture, so you get the living forest when plugged in and the longer battery life when not.
 - The loop has no sound. The film on YouTube does: wind and leaves computed from the same gusts that move the tree.
 
 ## Terminal transparency
