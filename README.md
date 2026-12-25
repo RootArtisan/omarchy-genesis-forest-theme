@@ -61,3 +61,5 @@ omarchy theme remove genesis-forest
 **Background generated with AI: the picture by Nano Banana Pro (Google), the animals filmed by Kling AI, via fal.ai.** The wind, the leaves, the mist and the light are moved by our own program, and so is the sound of the film. Colors by [@root.artisan](https://www.instagram.com/root.artisan/).
 
 Another theme of ours: [Forest in the Mist](https://github.com/RootArtisan/omarchy-forest-in-the-mist-theme).
+
+See this theme in motion, and our other themes: [rootartisan.com](https://rootartisan.com/genesis-forest)
